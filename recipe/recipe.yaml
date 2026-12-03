@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.0.1"
+  version: "2.0.2"
 
 package:
   name: primp
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/primp/primp-${{ version }}.tar.gz
-  sha256: 82ba17b077bef19a189d9ec8d77ca632496cb444e0f4fa37e27e90041cf0da8f
+  sha256: 5041dd02ad2c52bc30b3476e8d56d01db5ced663c870becc468153dd762fdd27
 
 build:
-  number: 2
+  number: 0
   script:
     env:
       PYTHONUTF8: "1"
